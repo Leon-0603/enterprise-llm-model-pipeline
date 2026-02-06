@@ -1,0 +1,69 @@
+# Python general
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+env/
+venv/
+.venv/
+ENV/
+env.bak/
+venv.bak/
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Logs & runtime artifacts
+*.log
+logs/
+tmp/
+temp/
+
+
+# Data & generated artifacts
+data/
+datasets/
+raw_data/
+processed_data/
+outputs/
+results/
+generated_answers/
+evaluation_results/
+
+
+# FAISS / embeddings
+*.faiss
+*.index
+embeddings/
+faiss_index/
+
+
+# Model checkpoints & weights
+models/
+checkpoints/
+*.bin
+*.safetensors
+*.pt
+*.ckpt
+
+
+# HuggingFace cache
+.cache/
+huggingface/
+hf_cache/
+
+
+# Local config / secrets
+.env
+.env.*
+config.local.yaml
+config.local.json
+
+# Jupyter (if any)
+.ipynb_checkpoints/

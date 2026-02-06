@@ -1,0 +1,7 @@
+fastapi
+uvicorn
+transformers
+peft
+torch
+requests
+pydantic>=1.10.0
